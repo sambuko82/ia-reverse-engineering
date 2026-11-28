@@ -1,0 +1,358 @@
+{
+  "meta": {
+    "title": "Universal Information-Architecture Blueprint",
+    "version": "1.0.0",
+    "domainAgnostic": true,
+    "sourceDomain": "seeksophie.com",
+    "sourceCluster": "Surabaya–Banyuwangi(Ijen)–Bali (Indonesia)",
+    "generatedAt": "2026-11-28T12:47:33.837Z",
+    "generator": "scripts/phase3-blueprint.mjs",
+    "sample": "21 pages / 7 archetypes (incl. 3 /id/ locale variants)"
+  },
+  "roleMapping": {
+    "magazine": {
+      "role": "TOFU_Guide",
+      "funnel": "top",
+      "intent": "informational"
+    },
+    "itineraries": {
+      "role": "TOFU_Guide",
+      "funnel": "top",
+      "intent": "informational"
+    },
+    "cities": {
+      "role": "MOFU_Hub",
+      "funnel": "middle",
+      "intent": "navigational"
+    },
+    "collections": {
+      "role": "MOFU_Hub",
+      "funnel": "middle",
+      "intent": "navigational"
+    },
+    "experiences": {
+      "role": "BOFU_Product",
+      "funnel": "bottom",
+      "intent": "transactional"
+    },
+    "hosts": {
+      "role": "Entity_Host",
+      "funnel": "entity",
+      "intent": "entity"
+    },
+    "locale_id": {
+      "role": "Locale_Layer",
+      "funnel": "cross-cutting",
+      "intent": "localized variant"
+    }
+  },
+  "funnelModel": [
+    {
+      "id": "TOFU_Guide",
+      "label": "TOFU — Guide",
+      "archetypes": [
+        "magazine",
+        "itineraries"
+      ],
+      "funnelPosition": "top",
+      "intent": "informational",
+      "metrics": {
+        "headingRatio": {
+          "h1": 1,
+          "h2": 4.2,
+          "h3": 14,
+          "string": "1 : 4.2 : 14.0"
+        },
+        "imageDensityPer1kVisibleWords": 32.52,
+        "avgFaqQuestionsPerPage": 2,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "Product",
+          "Article",
+          "Organization"
+        ],
+        "pagePropsKeys": [
+          "blog",
+          "linkableFaqsData",
+          "externalBlog",
+          "relatedBlogs",
+          "siteReview",
+          "translations",
+          "locale",
+          "travelItinerary"
+        ],
+        "internalLinksOut": {
+          "home": 1,
+          "magazine": 9,
+          "static": 14,
+          "countries": 1,
+          "collections": 8.3,
+          "cities": 1.7,
+          "experiences": 12.7,
+          "ambassador": 1,
+          "itineraries": 0.3
+        }
+      }
+    },
+    {
+      "id": "MOFU_Hub",
+      "label": "MOFU — City / Collection Hub",
+      "archetypes": [
+        "cities",
+        "collections"
+      ],
+      "funnelPosition": "middle",
+      "intent": "navigational",
+      "metrics": {
+        "headingRatio": {
+          "h1": 1,
+          "h2": 4.2,
+          "h3": 11,
+          "string": "1 : 4.2 : 11.0"
+        },
+        "imageDensityPer1kVisibleWords": 94.03,
+        "avgFaqQuestionsPerPage": 7.2,
+        "jsonLdTypes": [
+          "Product",
+          "TouristDestination",
+          "BreadcrumbList"
+        ],
+        "pagePropsKeys": [
+          "city",
+          "faqs",
+          "blogs",
+          "blogPagination",
+          "fieldNotes",
+          "cityHighlights",
+          "reviews",
+          "siteReview",
+          "topOptions",
+          "highlightOptions",
+          "options",
+          "collections",
+          "tags",
+          "translations",
+          "locale",
+          "totalCount",
+          "collection",
+          "tagNames",
+          "categories",
+          "categoryOptions",
+          "cityExploreMore"
+        ],
+        "internalLinksOut": {
+          "home": 1,
+          "magazine": 6,
+          "static": 14.3,
+          "experiences": 12.3,
+          "collections": 19.7,
+          "cities": 1,
+          "itineraries": 0.3,
+          "ambassador": 1,
+          "countries": 1
+        }
+      }
+    },
+    {
+      "id": "BOFU_Product",
+      "label": "BOFU — Product",
+      "archetypes": [
+        "experiences"
+      ],
+      "funnelPosition": "bottom",
+      "intent": "transactional",
+      "metrics": {
+        "headingRatio": {
+          "h1": 1,
+          "h2": 14.3,
+          "h3": 8,
+          "string": "1 : 14.3 : 8.0"
+        },
+        "imageDensityPer1kVisibleWords": 36.76,
+        "avgFaqQuestionsPerPage": 3,
+        "jsonLdTypes": [
+          "BreadcrumbList",
+          "TouristTrip",
+          "Product"
+        ],
+        "pagePropsKeys": [
+          "option",
+          "optionBrokenTrackingKinds",
+          "collection",
+          "collectionLocation",
+          "supplier",
+          "availableDates",
+          "availableDatePagination",
+          "accommodationRooms",
+          "transportItems",
+          "itineraryDays",
+          "transports",
+          "addons",
+          "tags",
+          "accessibilityTagIds",
+          "optionReviewsCount",
+          "faqs",
+          "faqPagination",
+          "prices",
+          "advancedGroupPrices",
+          "timeslots",
+          "endPoints",
+          "reviews",
+          "giftCollection",
+          "translations",
+          "locale"
+        ],
+        "internalLinksOut": {
+          "home": 1,
+          "magazine": 1,
+          "static": 14,
+          "hosts": 1,
+          "experiences": 9,
+          "ambassador": 1,
+          "collections": 0.7
+        }
+      }
+    },
+    {
+      "id": "Entity_Host",
+      "label": "Entity — Host Profile",
+      "archetypes": [
+        "hosts"
+      ],
+      "funnelPosition": "entity",
+      "intent": "entity",
+      "metrics": {
+        "headingRatio": {
+          "h1": 1,
+          "h2": 0,
+          "h3": 0,
+          "string": "1 : 0.0 : 0.0"
+        },
+        "imageDensityPer1kVisibleWords": 222.26,
+        "avgFaqQuestionsPerPage": 0,
+        "jsonLdTypes": [
+          "Organization"
+        ],
+        "pagePropsKeys": [
+          "supplier",
+          "translations",
+          "locale"
+        ],
+        "internalLinksOut": {
+          "home": 1,
+          "magazine": 1,
+          "static": 14,
+          "ambassador": 1
+        }
+      }
+    }
+  ],
+  "crossArchetypeLinkMatrix": {
+    "cities": {
+      "home": 1,
+      "magazine": 6,
+      "static": 14.3,
+      "experiences": 12.3,
+      "collections": 19.3,
+      "cities": 1,
+      "itineraries": 0.3,
+      "ambassador": 1
+    },
+    "collections": {
+      "home": 1,
+      "magazine": 2,
+      "static": 14,
+      "countries": 1,
+      "cities": 1,
+      "experiences": 11.3,
+      "collections": 19.7,
+      "ambassador": 1
+    },
+    "experiences": {
+      "home": 1,
+      "magazine": 1,
+      "static": 14,
+      "hosts": 1,
+      "experiences": 9,
+      "ambassador": 1,
+      "collections": 0.7
+    },
+    "hosts": {
+      "home": 1,
+      "magazine": 1,
+      "static": 14,
+      "ambassador": 1
+    },
+    "locale_id": {
+      "home": 1,
+      "magazine": 7.3,
+      "static": 14,
+      "countries": 1,
+      "cities": 2,
+      "experiences": 16,
+      "collections": 8.3,
+      "ambassador": 1,
+      "itineraries": 0.3
+    },
+    "itineraries": {
+      "home": 1,
+      "magazine": 1,
+      "static": 14,
+      "experiences": 9.3,
+      "cities": 1,
+      "ambassador": 1
+    },
+    "magazine": {
+      "home": 1,
+      "magazine": 9,
+      "static": 14,
+      "countries": 1,
+      "collections": 8.3,
+      "cities": 1.7,
+      "experiences": 12.7,
+      "ambassador": 1,
+      "itineraries": 0.3
+    }
+  },
+  "qaQueryFanOut": {
+    "totalQuestions": 103,
+    "byArchetype": {
+      "cities": 9,
+      "collections": 34,
+      "experiences": 9,
+      "hosts": 0,
+      "locale_id": 39,
+      "itineraries": 0,
+      "magazine": 12
+    },
+    "byFanOutTarget": {
+      "cities": 8,
+      "magazine": 6,
+      "experiences": 70,
+      "itineraries": 3,
+      "static": 1
+    },
+    "avgAnswerWords": 119.81
+  },
+  "localeLayer": {
+    "note": "Setiap archetype punya varian /{locale}/ dengan konten yang diterjemahkan penuh (bukan duplikat). Struktur heading, JSON-LD, dan pageProps identik; teks (H1, title, FAQ, body) dilokalkan. Template lokal: /{locale}/{path-sama}.",
+    "observedLocales": [
+      "id",
+      "zh",
+      "ms",
+      "de",
+      "nl"
+    ],
+    "translatedSample": {
+      "id": "Tur Gunung Bromo Terbaik / Segala yang Perlu Kamu Ketahui tentang Gunung Ijen, Indonesia"
+    }
+  },
+  "principles": [
+    "Satu H1 per halaman sebagai anchor entity; kedalaman H2/H3 tumbuh seiring niat (informasional < navigasional < transaksional).",
+    "Kepadatan gambar menurun dari entitas (image-heavy) ke editorial (text-forward); produk/hub berada di tengah.",
+    "Setiap halaman menautkan satu level 'naik' (ke hub/destinasi) dan satu level 'turun' (ke produk/sub-koleksi/entitas terkait).",
+    "FAQ/query fan-out menanam internal link bermakna dari jawaban ke produk/koleksi/hub, memperkuat topical cluster.",
+    "JSON-LD mengikuti jenis entitas: Article+Product (panduan), TouristDestination/Product (hub), Product+TouristTrip (produk), Organization (entitas).",
+    "pageProps adalah kontrak data per-archetype: daftar terkait, FAQ, review, dan translations/locale selalu ada."
+  ]
+}

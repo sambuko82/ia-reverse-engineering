@@ -1,0 +1,10 @@
+{
+  "name": "seeksophie-ia-re",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Information-architecture reverse-engineering for seeksophie.com",
+  "dependencies": {
+    "cheerio": "^1.2.0"
+  }
+}

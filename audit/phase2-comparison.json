@@ -1,0 +1,89 @@
+{
+  "table": [
+    {
+      "arch": "cities",
+      "n": 3,
+      "h1": 1,
+      "h2": 3.3,
+      "h3": 4.3,
+      "words": 21054,
+      "images": 96.7,
+      "ratio": 5.3,
+      "ld": 2,
+      "il": 55.3
+    },
+    {
+      "arch": "collections",
+      "n": 3,
+      "h1": 1,
+      "h2": 5,
+      "h3": 17.7,
+      "words": 21499,
+      "images": 111.7,
+      "ratio": 5.9,
+      "ld": 2,
+      "il": 51
+    },
+    {
+      "arch": "experiences",
+      "n": 3,
+      "h1": 1,
+      "h2": 14.3,
+      "h3": 8,
+      "words": 35152,
+      "images": 141,
+      "ratio": 3.9,
+      "ld": 3,
+      "il": 27.7
+    },
+    {
+      "arch": "hosts",
+      "n": 3,
+      "h1": 1,
+      "h2": 0,
+      "h3": 0,
+      "words": 1623.3,
+      "images": 33,
+      "ratio": 20.3,
+      "ld": 1,
+      "il": 17
+    },
+    {
+      "arch": "locale_id",
+      "n": 3,
+      "h1": 1,
+      "h2": 6.3,
+      "h3": 33.3,
+      "words": 24679,
+      "images": 76.3,
+      "ratio": 3.1,
+      "ld": 2.7,
+      "il": 51
+    },
+    {
+      "arch": "itineraries",
+      "n": 3,
+      "h1": 1,
+      "h2": 2,
+      "h3": 0,
+      "words": 29018.3,
+      "images": 36,
+      "ratio": 1.2,
+      "ld": 1,
+      "il": 27.3
+    },
+    {
+      "arch": "magazine",
+      "n": 3,
+      "h1": 1,
+      "h2": 6.3,
+      "h3": 28,
+      "words": 22441.7,
+      "images": 47.7,
+      "ratio": 2.2,
+      "ld": 3,
+      "il": 49
+    }
+  ],
+  "generatedAt": "2026-11-28T11:47:52.071Z"
+}

@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Large / regenerable audit artifacts
+audit/raw/
+audit/sitemap-map.json
+
+# Local scratch & non-project files
+acl-recovery/
+audit/.sandbox-probe.txt
